@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AdhisCakes | Cake Factory & Bakery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="logo">Adhis<span>Cakes</span></div>
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Our Cakes</a></li>
+        <li><a href="#booking">Book a Cake</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#tracking">Track Delivery</a></li>
+      </ul>
+    </nav>
+    <div class="header-contacts">
+      <a href="tel:0707145403" class="btn-call">📞 0707 145 403</a>
+      <a href="https://wa.me/254750878083?text=Hello%20AdhisCakes!%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener" class="btn-whatsapp">💬 WhatsApp</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Baking Your Sweetest Moments</h1>
+      <p>From towering wedding cakes to warm cinnamon rolls—every flavor you can imagine, crafted fresh daily at AdhisCakes Factory.</p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn-primary">Order Now</a>
+        <a href="#tracking" class="btn-secondary">Track Your Order</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cakes & Flavors Section -->
+  <section id="menu" class="section">
+    <h2 class="section-title">What We Bake</h2>
+    <p class="section-subtitle">All flavors available: Vanilla, Chocolate, Red Velvet, Black Forest, White Forest, Blueberry, Strawberry, Passion, Lemon, Carrot, Oreo, & Custom Blends!</p>
+    
+    <div class="grid-cards">
+      <div class="card">
+        <div class="card-icon">🎂</div>
+        <h3>Birthday Cakes</h3>
+        <p>Custom designs for kids and adults in any tier, shape, and flavor.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💍</div>
+        <h3>Wedding Cakes</h3>
+        <p>Elegant multi-tier masterpieces tailored to match your special day.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🎓</div>
+        <h3>Graduation Cakes</h3>
+        <p>Celebrate academic milestones with customized themed cakes.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">💖</div>
+        <h3>Anniversary Cakes</h3>
+        <p>Romantic and luxurious cakes to mark every year together.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🧁</div>
+        <h3>Cupcakes</h3>
+        <p>Moist, fluffy cupcakes topped with rich buttercream or fondant swirls.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🍩</div>
+        <h3>Doughnuts</h3>
+        <p>Soft, freshly glazed, filled, and decorated doughnuts made daily.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">🌀</div>
+        <h3>Cinnamon Rolls</h3>
+        <p>Warm, gooey cinnamon swirls drizzled with signature cream cheese icing.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon">✨</div>
+        <h3>Custom & More</h3>
+        <p>Baby showers, corporate events, cookies, brownies, and surprise boxes.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking Platform -->
+  <section id="booking" class="section bg-light">
+    <h2 class="section-title">Book Your Order</h2>
+    <p class="section-subtitle">Fill in your details below to receive a tracking ID and confirm your booking via WhatsApp.</p>
+
+    <div class="booking-container">
+      <form id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="custName">Full Name</label>
+            <input type="text" id="custName" required placeholder="e.g., Jane Doe">
+          </div>
+          <div class="form-group">
+            <label for="custPhone">Phone Number</label>
+            <input type="tel" id="custPhone" required placeholder="e.g., 0712 345 678">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cakeType">Cake / Treat Type</label>
+            <select id="cakeType" required>
+              <option value="Birthday Cake">Birthday Cake</option>
+              <option value="Wedding Cake">Wedding Cake</option>
+              <option value="Graduation Cake">Graduation Cake</option>
+              <option value="Anniversary Cake">Anniversary Cake</option>
+              <option value="Cupcakes">Cupcakes</option>
+              <option value="Doughnuts">Doughnuts</option>
+              <option value="Cinnamon Rolls">Cinnamon Rolls</option>
+              <option value="Other / Custom">Other / Custom</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="cakeFlavor">Flavor (All Flavors Available)</label>
+            <input type="text" id="cakeFlavor" required placeholder="e.g., Red Velvet, Black Forest, Vanilla...">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cakeSize">Weight / Quantity</label>
+            <input type="text" id="cakeSize" required placeholder="e.g., 2kg, 12 Cupcakes, 6 Rolls">
+          </div>
+          <div class="form-group">
+            <label for="deliveryDate">Delivery Date</label>
+            <input type="date" id="deliveryDate" required>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="deliveryLocation">Delivery Location</label>
+          <input type="text" id="deliveryLocation" required placeholder="e.g., Westlands, Nairobi / Pickup">
+        </div>
+
+        <div class="form-group">
+          <label for="cakeNotes">Special Instructions / Message on Cake</label>
+          <textarea id="cakeNotes" rows="3" placeholder="Write the message for the cake, colors, or design notes..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary full-width">Confirm Booking & Get Tracking ID</button>
+      </form>
+
+      <div id="bookingConfirmation" class="confirmation-box hidden">
+        <h3>🎉 Order Booked Successfully!</h3>
+        <p>Your Tracking ID is: <strong id="generatedTrackingId"></strong></p>
+        <p>Save this ID to track your delivery status below.</p>
+        <a id="whatsappConfirmLink" href="#" target="_blank" class="btn-whatsapp">Send Order Details to WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery & Post Work Section -->
+  <section id="gallery" class="section">
+    <h2 class="section-title">Factory Gallery</h2>
+    <p class="section-subtitle">Explore our recent creations—and post new factory work directly below.</p>
+
+    <!-- Admin Upload Panel -->
+    <div class="gallery-admin">
+      <h3>Post New Work (Factory Admin)</h3>
+      <form id="galleryForm" class="admin-form">
+        <input type="text" id="postTitle" required placeholder="Title (e.g., 3-Tier Gold Wedding Cake)">
+        <label for="postCategory">Category</label>
+        <select id="postCategory">
+          <option value="Birthday Cake">Birthday Cake</option>
+          <option value="Wedding Cake">Wedding Cake</option>
+          <option value="Graduation Cake">Graduation Cake</option>
+          <option value="Anniversary Cake">Anniversary Cake</option>
+          <option value="Cupcakes & Pastries">Cupcakes & Pastries</option>
+        </select>
+        <label for="postImage">Gallery image</label>
+        <input type="file" id="postImage" accept="image/*" required>
+        <button type="submit" class="btn-primary">Post to Gallery</button>
+      </form>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div id="galleryGrid" class="gallery-grid">
+      <!-- Default Showcase Items populated via JS -->
+    </div>
+  </section>
+
+  <!-- Delivery Tracking Section -->
+  <section id="tracking" class="section bg-light">
+    <h2 class="section-title">Track Your Delivery</h2>
+    <p class="section-subtitle">Enter your AdhisCakes Tracking ID to see live progress. (Try demo ID: <strong>AC-1001</strong> or use the ID from your booking above!)</p>
+
+    <div class="tracking-box">
+      <div class="tracking-search">
+        <input type="text" id="trackingInput" placeholder="Enter Tracking ID (e.g., AC-1001)">
+        <button id="trackBtn" class="btn-primary">Track Order</button>
+      </div>
+
+      <div id="trackingResult" class="tracking-result hidden">
+        <h3 id="trackOrderInfo"></h3>
+        <div class="progress-steps">
+          <div class="step" id="step-1">
+            <div class="circle">1</div>
+            <p>Order Received</p>
+          </div>
+          <div class="step" id="step-2">
+            <div class="circle">2</div>
+            <p>Baking & Decorating</p>
+          </div>
+          <div class="step" id="step-3">
+            <div class="circle">3</div>
+            <p>Out for Delivery</p>
+          </div>
+          <div class="step" id="step-4">
+            <div class="circle">4</div>
+            <p>Delivered</p>
+          </div>
+        </div>
+        <p class="track-status-text" id="trackStatusText"></p>
+      </div>
+
+      <p id="trackingError" class="error-msg hidden">Tracking ID not found. Please check your ID and try again.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <h3>AdhisCakes Factory</h3>
+        <p>Baking fresh daily with all flavors available.</p>
+      </div>
+      <div>
+        <h3>Contact Us</h3>
+        <p>Call: <a href="tel:0707145403">0707 145 403</a></p>
+        <p>WhatsApp: <a href="https://wa.me/254750878083" target="_blank" rel="noopener">0750 878 083</a></p>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 AdhisCakes. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/254750878083?text=Hello%20AdhisCakes!%20I%20want%20to%20order%20a%20cake." target="_blank" rel="noopener" class="floating-wa" title="Chat on WhatsApp">
+    💬
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
